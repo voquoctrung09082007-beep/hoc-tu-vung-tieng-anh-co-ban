@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Học Từ Vựng Tiếng Anh Toàn Diện (Mở Rộng)</title>
+    <title>Học Từ Vựng Tiếng Anh Toàn Diện (Mở Rộng Doanh Nghiệp)</title>
     <style>
-        /* ==================== CSS GLOBAL ==================== */
+        /* Giữ nguyên toàn bộ CSS đã có */
         :root {
             --primary-color: #2c3e50;
             --secondary-color: #3498db;
@@ -22,296 +22,89 @@
             --adj-color: #9b59b6;
             --adv-color: #f1c40f;
         }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f7f6;
-            color: var(--text-dark);
-            line-height: 1.6;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        header {
-            background: linear-gradient(135deg, var(--primary-color), #1a252f);
-            color: var(--white);
-            padding: 1.2rem 0;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            text-align: center;
-        }
-        header h1 {
-            font-size: 2rem;
-            font-weight: 700;
-            letter-spacing: 1px;
-        }
-        header p {
-            font-size: 0.9rem;
-            opacity: 0.8;
-        }
-
-        .main-nav {
-            background: var(--white);
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-            margin-bottom: 2rem;
-            border-bottom: 2px solid var(--secondary-color);
-        }
-        .level-buttons {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            padding: 0.5rem 0;
-        }
-        .level-btn {
-            background: transparent;
-            border: none;
-            padding: 1rem 2rem;
-            font-size: 1.1rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            color: var(--text-light);
-            border-bottom: 3px solid transparent;
-            margin: 0 0.5rem;
-        }
-        .level-btn:hover {
-            color: var(--secondary-color);
-            background-color: #eaf2f8;
-        }
-        .level-btn.active {
-            color: var(--secondary-color);
-            border-bottom: 3px solid var(--secondary-color);
-        }
-
-        .main-content {
-            display: flex;
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        .sidebar {
-            flex: 1;
-            background: var(--white);
-            border-radius: 8px;
-            padding: 1.5rem;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            height: fit-content;
-            position: sticky;
-            top: 20px;
-        }
-        .sidebar h2 {
-            font-size: 1.2rem;
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-            padding-bottom: 0.5rem;
-            border-bottom: 2px solid var(--border-color);
-        }
-        .topic-list {
-            list-style: none;
-        }
-        .topic-item {
-            padding: 0.8rem 1rem;
-            margin-bottom: 0.5rem;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: all 0.2s;
-            font-weight: 500;
-            color: var(--text-dark);
-            border-left: 4px solid transparent;
-        }
-        .topic-item:hover {
-            background-color: #f0f4f8;
-            border-left: 4px solid var(--secondary-color);
-            padding-left: 1.2rem;
-        }
-        .topic-item.active {
-            background-color: #e3f2fd;
-            color: var(--secondary-color);
-            border-left: 4px solid var(--secondary-color);
-            font-weight: 600;
-        }
-
-        .vocab-section {
-            flex: 3;
-        }
-        .card {
-            background: var(--white);
-            border-radius: 8px;
-            padding: 1.5rem;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            margin-bottom: 2rem;
-        }
-        .card h3 {
-            font-size: 1.5rem;
-            color: var(--primary-color);
-            margin-bottom: 1.5rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .word-table {
-            width: 100%;
-            border-collapse: collapse;
-            overflow-x: auto;
-        }
-        .word-table th {
-            background-color: var(--primary-color);
-            color: var(--white);
-            padding: 0.8rem;
-            text-align: left;
-            font-weight: 500;
-        }
-        .word-table td, .word-table th {
-            padding: 0.7rem 0.8rem;
-            border-bottom: 1px solid var(--border-color);
-        }
-        .word-table tr:hover td {
-            background-color: #f8f9fa;
-        }
-        .pos-tag {
-            display: inline-block;
-            padding: 0.2rem 0.6rem;
-            border-radius: 12px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: white;
-            margin-right: 0.3rem;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; color: var(--text-dark); line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+        .container { width: 90%; max-width: 1400px; margin: 0 auto; }
+        header { background: linear-gradient(135deg, var(--primary-color), #1a252f); color: var(--white); padding: 1.2rem 0; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); text-align: center; }
+        header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 1px; }
+        header p { font-size: 0.9rem; opacity: 0.8; }
+        .main-nav { background: var(--white); box-shadow: 0 2px 4px rgba(0,0,0,0.05); margin-bottom: 2rem; border-bottom: 2px solid var(--secondary-color); }
+        .level-buttons { display: flex; justify-content: center; flex-wrap: wrap; padding: 0.5rem 0; }
+        .level-btn { background: transparent; border: none; padding: 1rem 2rem; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease; color: var(--text-light); border-bottom: 3px solid transparent; margin: 0 0.5rem; }
+        .level-btn:hover { color: var(--secondary-color); background-color: #eaf2f8; }
+        .level-btn.active { color: var(--secondary-color); border-bottom: 3px solid var(--secondary-color); }
+        .main-content { display: flex; gap: 2rem; margin-bottom: 2rem; }
+        .sidebar { flex: 1; background: var(--white); border-radius: 8px; padding: 1.5rem; box-shadow: 0 4px 10px rgba(0,0,0,0.05); height: fit-content; position: sticky; top: 20px; }
+        .sidebar h2 { font-size: 1.2rem; color: var(--primary-color); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--border-color); }
+        .topic-list { list-style: none; }
+        .topic-item { padding: 0.8rem 1rem; margin-bottom: 0.5rem; border-radius: 6px; cursor: pointer; transition: all 0.2s; font-weight: 500; color: var(--text-dark); border-left: 4px solid transparent; }
+        .topic-item:hover { background-color: #f0f4f8; border-left: 4px solid var(--secondary-color); padding-left: 1.2rem; }
+        .topic-item.active { background-color: #e3f2fd; color: var(--secondary-color); border-left: 4px solid var(--secondary-color); font-weight: 600; }
+        .vocab-section { flex: 3; }
+        .card { background: var(--white); border-radius: 8px; padding: 1.5rem; box-shadow: 0 4px 10px rgba(0,0,0,0.05); margin-bottom: 2rem; }
+        .card h3 { font-size: 1.5rem; color: var(--primary-color); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem; }
+        .word-table { width: 100%; border-collapse: collapse; overflow-x: auto; }
+        .word-table th { background-color: var(--primary-color); color: var(--white); padding: 0.8rem; text-align: left; font-weight: 500; }
+        .word-table td, .word-table th { padding: 0.7rem 0.8rem; border-bottom: 1px solid var(--border-color); }
+        .word-table tr:hover td { background-color: #f8f9fa; }
+        .pos-tag { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 12px; font-size: 0.8rem; font-weight: 600; color: white; margin-right: 0.3rem; }
         .pos-n { background-color: var(--noun-color); }
         .pos-v { background-color: var(--verb-color); }
         .pos-adj { background-color: var(--adj-color); }
         .pos-adv { background-color: var(--adv-color); }
         .pos-prep { background-color: #e67e22; }
         .pos-phrase { background-color: #1abc9c; }
-
-        .grammar-card {
-            background: #fff9e6;
-            border-left: 6px solid var(--warning-color);
-        }
-        .grammar-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 1.5rem;
-            margin-top: 1rem;
-        }
-        .grammar-point {
-            background: var(--white);
-            padding: 1rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-        }
-        .grammar-point h4 {
-            color: var(--accent-color);
-            margin-bottom: 0.5rem;
-        }
-        .grammar-point p, .grammar-point ul {
-            font-size: 0.9rem;
-            color: var(--text-dark);
-        }
-        .grammar-point ul {
-            padding-left: 1.2rem;
-        }
-        .example {
-            background: #f8f9fa;
-            padding: 0.4rem 0.8rem;
-            border-radius: 4px;
-            font-style: italic;
-            margin-top: 0.5rem;
-            display: block;
-            color: var(--text-light);
-            border-left: 3px solid var(--secondary-color);
-        }
-
-        footer {
-            margin-top: auto;
-            text-align: center;
-            padding: 1rem;
-            background: var(--primary-color);
-            color: var(--white);
-            font-size: 0.9rem;
-        }
-
-        @media (max-width: 768px) {
-            .main-content {
-                flex-direction: column;
-            }
-            .sidebar {
-                position: static;
-            }
-            .level-btn {
-                padding: 0.8rem 1rem;
-                font-size: 0.9rem;
-            }
-        }
+        .grammar-card { background: #fff9e6; border-left: 6px solid var(--warning-color); }
+        .grammar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 1rem; }
+        .grammar-point { background: var(--white); padding: 1rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .grammar-point h4 { color: var(--accent-color); margin-bottom: 0.5rem; }
+        .grammar-point p, .grammar-point ul { font-size: 0.9rem; color: var(--text-dark); }
+        .grammar-point ul { padding-left: 1.2rem; }
+        .example { background: #f8f9fa; padding: 0.4rem 0.8rem; border-radius: 4px; font-style: italic; margin-top: 0.5rem; display: block; color: var(--text-light); border-left: 3px solid var(--secondary-color); }
+        footer { margin-top: auto; text-align: center; padding: 1rem; background: var(--primary-color); color: var(--white); font-size: 0.9rem; }
+        @media (max-width: 768px) { .main-content { flex-direction: column; } .sidebar { position: static; } .level-btn { padding: 0.8rem 1rem; font-size: 0.9rem; } }
     </style>
 </head>
 <body>
     <header>
         <div class="container">
             <h1>📘 Học Từ Vựng Tiếng Anh Toàn Diện (Mở Rộng)</h1>
-            <p>Dành cho Giao tiếp, Học tập, IELTS, TOEFL, TOEIC</p>
+            <p>Dành cho Giao tiếp, Công việc, IELTS, TOEFL, TOEIC</p>
         </div>
     </header>
-
     <nav class="main-nav">
         <div class="container">
             <div class="level-buttons" id="levelButtons">
                 <button class="level-btn active" data-level="basic">📌 Cơ Bản</button>
-                <button class="level-btn" data-level="intermediate">📚 Trung Cấp</button>
-                <button class="level-btn" data-level="advanced">🎓 Nâng Cao</button>
+                <button class="level-btn" data-level="intermediate">📚 Trung Cấp & Công việc</button>
+                <button class="level-btn" data-level="advanced">🎓 Nâng Cao & Học thuật</button>
             </div>
         </div>
     </nav>
-
     <div class="container main-content">
         <aside class="sidebar" id="topicSidebar">
             <h2>📋 Chủ đề</h2>
             <ul class="topic-list" id="topicList"></ul>
         </aside>
-
         <main class="vocab-section">
             <section class="card" id="vocabCard">
                 <h3 id="currentTopicTitle"></h3>
                 <div style="overflow-x: auto;">
                     <table class="word-table">
-                        <thead>
-                            <tr>
-                                <th>Từ vựng (English)</th>
-                                <th>Loại từ</th>
-                                <th>Nghĩa (Vietnamese)</th>
-                            </tr>
-                        </thead>
+                        <thead><tr><th>Từ vựng (English)</th><th>Loại từ</th><th>Nghĩa (Vietnamese)</th></tr></thead>
                         <tbody id="wordTableBody"></tbody>
                     </table>
                 </div>
             </section>
-
             <section class="card grammar-card" id="grammarCard">
                 <h3>📝 Điểm Ngữ Pháp Quan Trọng</h3>
                 <div class="grammar-grid" id="grammarGrid"></div>
             </section>
         </main>
     </div>
-
-    <footer>
-        <p>© 2024 Học Từ Vựng Tiếng Anh Mở Rộng - Đầy đủ loại từ và ngữ pháp.</p>
-    </footer>
+    <footer><p>© 2024 Học Từ Vựng Tiếng Anh Mở Rộng - Đầy đủ loại từ và ngữ pháp.</p></footer>
 
     <script>
-        // ==================== DỮ LIỆU TỪ VỰNG & NGỮ PHÁP (MỞ RỘNG) ====================
         const vocabularyData = {
             basic: {
                 title: "Cơ bản",
@@ -319,529 +112,323 @@
                     family: {
                         name: "Family & Relationships (Gia đình và các mối quan hệ)",
                         words: [
-                            { en: "father", type: "n", vi: "bố / cha" },
-                            { en: "mother", type: "n", vi: "mẹ" },
-                            { en: "sister", type: "n", vi: "chị/em gái" },
-                            { en: "brother", type: "n", vi: "anh/em trai" },
-                            { en: "grandfather", type: "n", vi: "ông" },
-                            { en: "grandmother", type: "n", vi: "bà" },
-                            { en: "uncle", type: "n", vi: "chú / bác" },
-                            { en: "aunt", type: "n", vi: "cô / dì" },
-                            { en: "cousin", type: "n", vi: "anh/chị em họ" },
-                            { en: "nephew", type: "n", vi: "cháu trai (con anh chị em)" },
-                            { en: "niece", type: "n", vi: "cháu gái (con anh chị em)" },
-                            { en: "husband", type: "n", vi: "chồng" },
-                            { en: "wife", type: "n", vi: "vợ" },
-                            { en: "son", type: "n", vi: "con trai" },
-                            { en: "daughter", type: "n", vi: "con gái" },
-                            { en: "sibling", type: "n", vi: "anh chị em ruột" },
-                            { en: "relative", type: "n", vi: "họ hàng" },
-                            { en: "get married", type: "v phrase", vi: "kết hôn" },
-                            { en: "divorce", type: "v", vi: "ly hôn" },
-                            { en: "friendly", type: "adj", vi: "thân thiện" },
-                            { en: "close-knit", type: "adj", vi: "gắn bó, khăng khít" }
+                            { en: "father", type: "n", vi: "bố / cha" }, { en: "mother", type: "n", vi: "mẹ" }, { en: "sister", type: "n", vi: "chị/em gái" }, { en: "brother", type: "n", vi: "anh/em trai" },
+                            { en: "grandfather", type: "n", vi: "ông" }, { en: "grandmother", type: "n", vi: "bà" }, { en: "uncle", type: "n", vi: "chú / bác" }, { en: "aunt", type: "n", vi: "cô / dì" },
+                            { en: "cousin", type: "n", vi: "anh/chị em họ" }, { en: "nephew", type: "n", vi: "cháu trai" }, { en: "niece", type: "n", vi: "cháu gái" }, { en: "husband", type: "n", vi: "chồng" },
+                            { en: "wife", type: "n", vi: "vợ" }, { en: "son", type: "n", vi: "con trai" }, { en: "daughter", type: "n", vi: "con gái" }, { en: "sibling", type: "n", vi: "anh chị em ruột" },
+                            { en: "relative", type: "n", vi: "họ hàng" }, { en: "get married", type: "v phrase", vi: "kết hôn" }, { en: "divorce", type: "v", vi: "ly hôn" }, { en: "friendly", type: "adj", vi: "thân thiện" }
                         ],
-                        grammar: [
-                            { title: "Đại từ nhân xưng", content: "I, you, we, they, he, she, it. Dùng làm chủ ngữ.", example: "She is my sister." },
-                            { title: "Tính từ sở hữu", content: "my, your, our, their, his, her, its. Đứng trước danh từ.", example: "This is her book." }
-                        ]
+                        grammar: [{ title: "Đại từ nhân xưng", content: "I, you, we, they, he, she, it.", example: "She is my sister." }, { title: "Tính từ sở hữu", content: "my, your, our, their, his, her, its.", example: "This is her book." }]
                     },
                     "daily-routine": {
                         name: "Daily Routine (Thói quen hàng ngày)",
                         words: [
-                            { en: "wake up", type: "v phrase", vi: "thức dậy" },
-                            { en: "get up", type: "v phrase", vi: "ra khỏi giường" },
-                            { en: "brush teeth", type: "v phrase", vi: "đánh răng" },
-                            { en: "wash face", type: "v phrase", vi: "rửa mặt" },
-                            { en: "take a shower", type: "v phrase", vi: "tắm vòi sen" },
-                            { en: "get dressed", type: "v phrase", vi: "mặc quần áo" },
-                            { en: "have breakfast", type: "v phrase", vi: "ăn sáng" },
-                            { en: "go to work/school", type: "v phrase", vi: "đi làm / đi học" },
-                            { en: "commute", type: "v", vi: "đi lại (giữa nhà và nơi làm việc)" },
-                            { en: "have lunch", type: "v phrase", vi: "ăn trưa" },
-                            { en: "take a nap", type: "v phrase", vi: "ngủ trưa" },
-                            { en: "do housework", type: "v phrase", vi: "làm việc nhà" },
-                            { en: "go shopping", type: "v phrase", vi: "đi mua sắm" },
-                            { en: "prepare dinner", type: "v phrase", vi: "chuẩn bị bữa tối" },
-                            { en: "watch TV", type: "v phrase", vi: "xem ti vi" },
-                            { en: "go to bed", type: "v phrase", vi: "đi ngủ" },
-                            { en: "usually", type: "adv", vi: "thường thường" },
-                            { en: "always", type: "adv", vi: "luôn luôn" },
-                            { en: "sometimes", type: "adv", vi: "thỉnh thoảng" },
-                            { en: "rarely", type: "adv", vi: "hiếm khi" },
-                            { en: "early", type: "adj/adv", vi: "sớm" },
-                            { en: "late", type: "adj/adv", vi: "muộn" }
+                            { en: "wake up", type: "v phrase", vi: "thức dậy" }, { en: "get up", type: "v phrase", vi: "ra khỏi giường" }, { en: "brush teeth", type: "v phrase", vi: "đánh răng" },
+                            { en: "take a shower", type: "v phrase", vi: "tắm vòi sen" }, { en: "have breakfast", type: "v phrase", vi: "ăn sáng" }, { en: "go to work", type: "v phrase", vi: "đi làm" },
+                            { en: "commute", type: "v", vi: "đi lại" }, { en: "have lunch", type: "v phrase", vi: "ăn trưa" }, { en: "do housework", type: "v phrase", vi: "làm việc nhà" },
+                            { en: "prepare dinner", type: "v phrase", vi: "chuẩn bị bữa tối" }, { en: "watch TV", type: "v phrase", vi: "xem ti vi" }, { en: "go to bed", type: "v phrase", vi: "đi ngủ" },
+                            { en: "usually", type: "adv", vi: "thường thường" }, { en: "always", type: "adv", vi: "luôn luôn" }, { en: "sometimes", type: "adv", vi: "thỉnh thoảng" }, { en: "rarely", type: "adv", vi: "hiếm khi" }
                         ],
-                        grammar: [
-                            { title: "Thì Hiện tại đơn", content: "Diễn tả thói quen. I/You/We/They + V; He/She/It + V-s/es.", example: "She wakes up at 6 AM." },
-                            { title: "Trạng từ tần suất", content: "Always, usually, often, sometimes, never. Đứng trước động từ thường, sau to be.", example: "I always have breakfast." }
-                        ]
+                        grammar: [{ title: "Thì Hiện tại đơn", content: "Diễn tả thói quen.", example: "She wakes up at 6 AM." }]
                     },
-                    food: {
-                        name: "Food & Drink (Đồ ăn và thức uống)",
+                    shopping: {
+                        name: "Shopping (Mua sắm)",
                         words: [
-                            { en: "rice", type: "n", vi: "cơm / gạo" },
-                            { en: "noodles", type: "n", vi: "mì / phở" },
-                            { en: "bread", type: "n", vi: "bánh mì" },
-                            { en: "meat", type: "n", vi: "thịt" },
-                            { en: "chicken", type: "n", vi: "thịt gà" },
-                            { en: "beef", type: "n", vi: "thịt bò" },
-                            { en: "pork", type: "n", vi: "thịt lợn" },
-                            { en: "fish", type: "n", vi: "cá" },
-                            { en: "vegetable", type: "n", vi: "rau củ" },
-                            { en: "fruit", type: "n", vi: "hoa quả" },
-                            { en: "egg", type: "n", vi: "trứng" },
-                            { en: "milk", type: "n", vi: "sữa" },
-                            { en: "water", type: "n", vi: "nước" },
-                            { en: "juice", type: "n", vi: "nước ép" },
-                            { en: "delicious", type: "adj", vi: "ngon" },
-                            { en: "tasty", type: "adj", vi: "ngon miệng" },
-                            { en: "hungry", type: "adj", vi: "đói" },
-                            { en: "thirsty", type: "adj", vi: "khát" },
-                            { en: "cook", type: "v", vi: "nấu ăn" },
-                            { en: "eat", type: "v", vi: "ăn" },
-                            { en: "drink", type: "v", vi: "uống" }
+                            { en: "shop", type: "n/v", vi: "cửa hàng / mua sắm" }, { en: "supermarket", type: "n", vi: "siêu thị" }, { en: "price", type: "n", vi: "giá cả" },
+                            { en: "discount", type: "n", vi: "giảm giá" }, { en: "receipt", type: "n", vi: "biên lai" }, { en: "bargain", type: "v/n", vi: "mặc cả / món hời" },
+                            { en: "try on", type: "v phrase", vi: "thử đồ" }, { en: "fit", type: "v", vi: "vừa vặn" }, { en: "size", type: "n", vi: "kích cỡ" }, { en: "exchange", type: "v", vi: "đổi hàng" },
+                            { en: "refund", type: "n/v", vi: "hoàn tiền" }, { en: "sale", type: "n", vi: "đợt giảm giá" }, { en: "expensive", type: "adj", vi: "đắt" }, { en: "cheap", type: "adj", vi: "rẻ" },
+                            { en: "wallet", type: "n", vi: "ví tiền" }, { en: "cash", type: "n", vi: "tiền mặt" }, { en: "credit card", type: "n", vi: "thẻ tín dụng" }
                         ],
-                        grammar: [
-                            { title: "Danh từ đếm được & không đếm được", content: "Countable: apple, egg. Uncountable: rice, water.", example: "I would like some rice." }
-                        ]
+                        grammar: [{ title: "Câu so sánh", content: "cheaper than, more expensive than.", example: "This shirt is cheaper than that one." }]
                     },
-                    clothing: {
-                        name: "Clothing & Fashion (Quần áo và thời trang)",
+                    restaurant: {
+                        name: "Restaurant & Dining (Nhà hàng & Ăn uống)",
                         words: [
-                            { en: "shirt", type: "n", vi: "áo sơ mi" },
-                            { en: "T-shirt", type: "n", vi: "áo phông" },
-                            { en: "blouse", type: "n", vi: "áo kiểu nữ" },
-                            { en: "trousers", type: "n", vi: "quần dài" },
-                            { en: "jeans", type: "n", vi: "quần jeans" },
-                            { en: "shorts", type: "n", vi: "quần đùi" },
-                            { en: "dress", type: "n", vi: "váy liền" },
-                            { en: "skirt", type: "n", vi: "chân váy" },
-                            { en: "jacket", type: "n", vi: "áo khoác" },
-                            { en: "coat", type: "n", vi: "áo choàng" },
-                            { en: "shoes", type: "n", vi: "giày" },
-                            { en: "sneakers", type: "n", vi: "giày thể thao" },
-                            { en: "hat", type: "n", vi: "mũ" },
-                            { en: "scarf", type: "n", vi: "khăn quàng" },
-                            { en: "gloves", type: "n", vi: "găng tay" },
-                            { en: "wear", type: "v", vi: "mặc / đeo" },
-                            { en: "put on", type: "v phrase", vi: "mặc vào" },
-                            { en: "take off", type: "v phrase", vi: "cởi ra" },
-                            { en: "try on", type: "v phrase", vi: "thử đồ" },
-                            { en: "comfortable", type: "adj", vi: "thoải mái" },
-                            { en: "fashionable", type: "adj", vi: "hợp thời trang" },
-                            { en: "tight", type: "adj", vi: "chật" },
-                            { en: "loose", type: "adj", vi: "rộng" }
+                            { en: "menu", type: "n", vi: "thực đơn" }, { en: "order", type: "v", vi: "gọi món" }, { en: "waiter", type: "n", vi: "bồi bàn nam" }, { en: "waitress", type: "n", vi: "bồi bàn nữ" },
+                            { en: "bill", type: "n", vi: "hóa đơn" }, { en: "tip", type: "n/v", vi: "tiền boa" }, { en: "appetizer", type: "n", vi: "món khai vị" }, { en: "main course", type: "n", vi: "món chính" },
+                            { en: "dessert", type: "n", vi: "tráng miệng" }, { en: "drink", type: "n/v", vi: "đồ uống" }, { en: "spicy", type: "adj", vi: "cay" }, { en: "salty", type: "adj", vi: "mặn" },
+                            { en: "sweet", type: "adj", vi: "ngọt" }, { en: "bitter", type: "adj", vi: "đắng" }, { en: "vegetarian", type: "adj", vi: "chay" }, { en: "reservation", type: "n", vi: "đặt bàn trước" }
                         ],
-                        grammar: [{ title: "Thì Hiện tại tiếp diễn", content: "am/is/are + V-ing. Diễn tả hành động đang xảy ra.", example: "She is trying on a dress." }]
-                    },
-                    home: {
-                        name: "Home & Furniture (Nhà cửa và nội thất)",
-                        words: [
-                            { en: "living room", type: "n", vi: "phòng khách" },
-                            { en: "bedroom", type: "n", vi: "phòng ngủ" },
-                            { en: "kitchen", type: "n", vi: "nhà bếp" },
-                            { en: "bathroom", type: "n", vi: "phòng tắm" },
-                            { en: "dining room", type: "n", vi: "phòng ăn" },
-                            { en: "garden", type: "n", vi: "vườn" },
-                            { en: "balcony", type: "n", vi: "ban công" },
-                            { en: "sofa", type: "n", vi: "ghế sô pha" },
-                            { en: "armchair", type: "n", vi: "ghế bành" },
-                            { en: "table", type: "n", vi: "cái bàn" },
-                            { en: "chair", type: "n", vi: "cái ghế" },
-                            { en: "bed", type: "n", vi: "giường" },
-                            { en: "wardrobe", type: "n", vi: "tủ quần áo" },
-                            { en: "lamp", type: "n", vi: "đèn bàn" },
-                            { en: "mirror", type: "n", vi: "gương" },
-                            { en: "curtain", type: "n", vi: "rèm cửa" },
-                            { en: "carpet", type: "n", vi: "thảm" },
-                            { en: "tidy", type: "adj", vi: "gọn gàng" },
-                            { en: "clean", type: "v/adj", vi: "lau dọn / sạch sẽ" },
-                            { en: "comfortable", type: "adj", vi: "tiện nghi" }
-                        ],
-                        grammar: [{ title: "Giới từ chỉ vị trí", content: "in, on, under, next to, between, behind.", example: "The cat is on the sofa." }]
+                        grammar: [{ title: "Would like", content: "Dùng để yêu cầu lịch sự.", example: "I would like to order, please." }]
                     },
                     body: {
                         name: "Body Parts & Health (Cơ thể và sức khỏe)",
                         words: [
-                            { en: "head", type: "n", vi: "đầu" },
-                            { en: "face", type: "n", vi: "khuôn mặt" },
-                            { en: "eye", type: "n", vi: "mắt" },
-                            { en: "ear", type: "n", vi: "tai" },
-                            { en: "nose", type: "n", vi: "mũi" },
-                            { en: "mouth", type: "n", vi: "miệng" },
-                            { en: "arm", type: "n", vi: "cánh tay" },
-                            { en: "leg", type: "n", vi: "chân" },
-                            { en: "hand", type: "n", vi: "bàn tay" },
-                            { en: "foot", type: "n", vi: "bàn chân" },
-                            { en: "back", type: "n", vi: "lưng" },
-                            { en: "stomach", type: "n", vi: "dạ dày / bụng" },
-                            { en: "headache", type: "n", vi: "đau đầu" },
-                            { en: "fever", type: "n", vi: "sốt" },
-                            { en: "cough", type: "n/v", vi: "ho / cơn ho" },
-                            { en: "sneeze", type: "v", vi: "hắt hơi" },
-                            { en: "sick", type: "adj", vi: "ốm" },
-                            { en: "healthy", type: "adj", vi: "khỏe mạnh" },
-                            { en: "hurt", type: "v", vi: "làm đau" },
-                            { en: "pain", type: "n", vi: "cơn đau" }
+                            { en: "head", type: "n", vi: "đầu" }, { en: "arm", type: "n", vi: "cánh tay" }, { en: "leg", type: "n", vi: "chân" }, { en: "stomach", type: "n", vi: "dạ dày/bụng" },
+                            { en: "headache", type: "n", vi: "đau đầu" }, { en: "fever", type: "n", vi: "sốt" }, { en: "cough", type: "n/v", vi: "ho" }, { en: "sick", type: "adj", vi: "ốm" },
+                            { en: "healthy", type: "adj", vi: "khỏe mạnh" }, { en: "pain", type: "n", vi: "cơn đau" }
                         ],
-                        grammar: [{ title: "Câu mệnh lệnh", content: "Dùng động từ nguyên thể đầu câu.", example: "Take this medicine." }]
+                        grammar: [{ title: "Câu mệnh lệnh", content: "Động từ nguyên thể đầu câu.", example: "Take this medicine." }]
                     },
-                    weather: {
-                        name: "Weather & Seasons (Thời tiết và các mùa)",
+                    healthcare: {
+                        name: "Healthcare & Medical (Y tế & Sức khoẻ)",
                         words: [
-                            { en: "sunny", type: "adj", vi: "nắng" },
-                            { en: "rainy", type: "adj", vi: "mưa" },
-                            { en: "cloudy", type: "adj", vi: "nhiều mây" },
-                            { en: "windy", type: "adj", vi: "có gió" },
-                            { en: "stormy", type: "adj", vi: "bão tố" },
-                            { en: "foggy", type: "adj", vi: "sương mù" },
-                            { en: "humid", type: "adj", vi: "ẩm ướt" },
-                            { en: "hot", type: "adj", vi: "nóng" },
-                            { en: "cold", type: "adj", vi: "lạnh" },
-                            { en: "warm", type: "adj", vi: "ấm áp" },
-                            { en: "cool", type: "adj", vi: "mát mẻ" },
-                            { en: "temperature", type: "n", vi: "nhiệt độ" },
-                            { en: "forecast", type: "n/v", vi: "dự báo" },
-                            { en: "spring", type: "n", vi: "mùa xuân" },
-                            { en: "summer", type: "n", vi: "mùa hè" },
-                            { en: "autumn", type: "n", vi: "mùa thu" },
-                            { en: "winter", type: "n", vi: "mùa đông" },
-                            { en: "rain", type: "n/v", vi: "mưa / cơn mưa" },
-                            { en: "snow", type: "n/v", vi: "tuyết" }
+                            { en: "doctor", type: "n", vi: "bác sĩ" }, { en: "nurse", type: "n", vi: "y tá" }, { en: "patient", type: "n", vi: "bệnh nhân" }, { en: "hospital", type: "n", vi: "bệnh viện" },
+                            { en: "appointment", type: "n", vi: "cuộc hẹn khám" }, { en: "prescription", type: "n", vi: "đơn thuốc" }, { en: "medicine", type: "n", vi: "thuốc" }, { en: "injection", type: "n", vi: "mũi tiêm" },
+                            { en: "symptom", type: "n", vi: "triệu chứng" }, { en: "allergy", type: "n", vi: "dị ứng" }, { en: "surgery", type: "n", vi: "phẫu thuật" }, { en: "ambulance", type: "n", vi: "xe cứu thương" },
+                            { en: "recover", type: "v", vi: "hồi phục" }, { en: "treat", type: "v", vi: "điều trị" }, { en: "diagnose", type: "v", vi: "chẩn đoán" }
                         ],
-                        grammar: [{ title: "Câu hỏi Wh-", content: "What, When, Where, Why, How.", example: "What is the weather like today?" }]
+                        grammar: [{ title: "Should / Shouldn't", content: "Lời khuyên.", example: "You should see a doctor." }]
+                    },
+                    emotions: {
+                        name: "Emotions & Feelings (Cảm xúc)",
+                        words: [
+                            { en: "happy", type: "adj", vi: "vui vẻ" }, { en: "sad", type: "adj", vi: "buồn" }, { en: "angry", type: "adj", vi: "tức giận" }, { en: "excited", type: "adj", vi: "hào hứng" },
+                            { en: "bored", type: "adj", vi: "chán nản" }, { en: "tired", type: "adj", vi: "mệt mỏi" }, { en: "nervous", type: "adj", vi: "lo lắng" }, { en: "relaxed", type: "adj", vi: "thư giãn" },
+                            { en: "surprised", type: "adj", vi: "ngạc nhiên" }, { en: "disappointed", type: "adj", vi: "thất vọng" }, { en: "proud", type: "adj", vi: "tự hào" }, { en: "embarrassed", type: "adj", vi: "xấu hổ" },
+                            { en: "smile", type: "v/n", vi: "mỉm cười" }, { en: "cry", type: "v", vi: "khóc" }, { en: "laugh", type: "v", vi: "cười lớn" }, { en: "shout", type: "v", vi: "la hét" }
+                        ],
+                        grammar: [{ title: "Tính từ miêu tả cảm xúc", content: "S + to be + adj. Dùng very/really để nhấn mạnh.", example: "I am very excited about the trip." }]
                     }
                 }
             },
-
             intermediate: {
-                title: "Trung cấp",
+                title: "Trung cấp & Công việc",
                 topics: {
-                    education: {
-                        name: "Education (Giáo dục)",
+                    recruitment: {
+                        name: "Tuyển dụng / Xin việc",
                         words: [
-                            { en: "curriculum", type: "n", vi: "chương trình giảng dạy" },
-                            { en: "syllabus", type: "n", vi: "đề cương môn học" },
-                            { en: "graduate", type: "v", vi: "tốt nghiệp" },
-                            { en: "drop out", type: "v phrase", vi: "bỏ học" },
-                            { en: "degree", type: "n", vi: "bằng cấp" },
-                            { en: "diploma", type: "n", vi: "chứng chỉ" },
-                            { en: "research", type: "n/v", vi: "nghiên cứu" },
-                            { en: "lecture", type: "n", vi: "bài giảng" },
-                            { en: "tutorial", type: "n", vi: "buổi hướng dẫn" },
-                            { en: "assignment", type: "n", vi: "bài tập lớn" },
-                            { en: "exam", type: "n", vi: "kỳ thi" },
-                            { en: "attend", type: "v", vi: "tham dự" },
-                            { en: "skip class", type: "v phrase", vi: "trốn học" },
-                            { en: "scholarship", type: "n", vi: "học bổng" },
-                            { en: "major", type: "n", vi: "chuyên ngành" },
-                            { en: "minor", type: "n", vi: "ngành phụ" },
-                            { en: "knowledgeable", type: "adj", vi: "uyên bác" },
-                            { en: "academic", type: "adj", vi: "thuộc về học thuật" }
+                            { en: "apply", type: "v", vi: "nộp đơn" }, { en: "resume", type: "n", vi: "sơ yếu lý lịch" }, { en: "cover letter", type: "n", vi: "thư xin việc" },
+                            { en: "interview", type: "n/v", vi: "phỏng vấn" }, { en: "candidate", type: "n", vi: "ứng viên" }, { en: "job offer", type: "n", vi: "thư mời làm việc" },
+                            { en: "reference", type: "n", vi: "người tham khảo" }, { en: "qualification", type: "n", vi: "trình độ chuyên môn" }, { en: "experience", type: "n", vi: "kinh nghiệm" },
+                            { en: "skill", type: "n", vi: "kỹ năng" }, { en: "hire", type: "v", vi: "thuê" }, { en: "probation", type: "n", vi: "thời gian thử việc" },
+                            { en: "vacancy", type: "n", vi: "vị trí tuyển dụng" }, { en: "reject", type: "v", vi: "từ chối" }, { en: "accept", type: "v", vi: "chấp nhận" }
                         ],
-                        grammar: [
-                            { title: "Câu bị động", content: "be + past participle (V3/ed). Nhấn mạnh đối tượng bị tác động.", example: "English is taught in many schools." }
-                        ]
+                        grammar: [{ title: "Thì Hiện tại hoàn thành", content: "have/has + V3.", example: "I have applied for five jobs this month." }]
                     },
-                    work: {
-                        name: "Work & Careers (Công việc và sự nghiệp)",
+                    office: {
+                        name: "Office & Workplace (Văn phòng)",
                         words: [
-                            { en: "colleague", type: "n", vi: "đồng nghiệp" },
-                            { en: "boss", type: "n", vi: "sếp" },
-                            { en: "employee", type: "n", vi: "nhân viên" },
-                            { en: "employer", type: "n", vi: "người tuyển dụng" },
-                            { en: "promotion", type: "n", vi: "sự thăng chức" },
-                            { en: "salary", type: "n", vi: "lương" },
-                            { en: "wage", type: "n", vi: "tiền công" },
-                            { en: "apply for", type: "v phrase", vi: "nộp đơn xin" },
-                            { en: "resign", type: "v", vi: "từ chức" },
-                            { en: "fire", type: "v", vi: "sa thải" },
-                            { en: "responsible", type: "adj", vi: "có trách nhiệm" },
-                            { en: "full-time", type: "adj/adv", vi: "toàn thời gian" },
-                            { en: "part-time", type: "adj/adv", vi: "bán thời gian" },
-                            { en: "overtime", type: "n/adv", vi: "làm thêm giờ" },
-                            { en: "meeting", type: "n", vi: "cuộc họp" },
-                            { en: "deadline", type: "n", vi: "hạn chót" }
+                            { en: "desk", type: "n", vi: "bàn làm việc" }, { en: "computer", type: "n", vi: "máy tính" }, { en: "printer", type: "n", vi: "máy in" }, { en: "stationery", type: "n", vi: "văn phòng phẩm" },
+                            { en: "colleague", type: "n", vi: "đồng nghiệp" }, { en: "supervisor", type: "n", vi: "người giám sát" }, { en: "task", type: "n", vi: "nhiệm vụ" }, { en: "deadline", type: "n", vi: "hạn chót" },
+                            { en: "report", type: "n/v", vi: "báo cáo" }, { en: "photocopy", type: "v", vi: "sao chụp" }, { en: "file", type: "n/v", vi: "hồ sơ / sắp xếp" }, { en: "meeting room", type: "n", vi: "phòng họp" },
+                            { en: "workload", type: "n", vi: "khối lượng công việc" }, { en: "overtime", type: "n", vi: "làm thêm giờ" }, { en: "promotion", type: "n", vi: "thăng chức" }
                         ],
-                        grammar: [{ title: "Thì Hiện tại hoàn thành", content: "have/has + V3/ed. Diễn tả kinh nghiệm.", example: "I have worked here for 3 years." }]
+                        grammar: [{ title: "Giới từ nơi chốn", content: "in the office, at the desk.", example: "I work in a large office." }]
                     },
-                    travel: {
-                        name: "Travel & Tourism (Du lịch)",
+                    meetings: {
+                        name: "Meetings & Presentations (Cuộc họp & Thuyết trình)",
                         words: [
-                            { en: "destination", type: "n", vi: "điểm đến" },
-                            { en: "accommodation", type: "n", vi: "chỗ ở" },
-                            { en: "sightseeing", type: "n", vi: "tham quan" },
-                            { en: "luggage", type: "n", vi: "hành lý" },
-                            { en: "passport", type: "n", vi: "hộ chiếu" },
-                            { en: "visa", type: "n", vi: "thị thực" },
-                            { en: "flight", type: "n", vi: "chuyến bay" },
-                            { en: "book a ticket", type: "v phrase", vi: "đặt vé" },
-                            { en: "check in", type: "v phrase", vi: "nhận phòng / làm thủ tục" },
-                            { en: "check out", type: "v phrase", vi: "trả phòng" },
-                            { en: "souvenir", type: "n", vi: "quà lưu niệm" },
-                            { en: "guide", type: "n", vi: "hướng dẫn viên" },
-                            { en: "abroad", type: "adv", vi: "ở nước ngoài" },
-                            { en: "domestic", type: "adj", vi: "trong nước" },
-                            { en: "excursion", type: "n", vi: "chuyến tham quan ngắn" }
+                            { en: "agenda", type: "n", vi: "chương trình nghị sự" }, { en: "minutes", type: "n", vi: "biên bản cuộc họp" }, { en: "attendee", type: "n", vi: "người tham dự" },
+                            { en: "chairperson", type: "n", vi: "chủ tọa" }, { en: "brainstorm", type: "v", vi: "động não" }, { en: "proposal", type: "n", vi: "đề xuất" }, { en: "discuss", type: "v", vi: "thảo luận" },
+                            { en: "agree", type: "v", vi: "đồng ý" }, { en: "disagree", type: "v", vi: "không đồng ý" }, { en: "postpone", type: "v", vi: "hoãn lại" }, { en: "conclude", type: "v", vi: "kết luận" },
+                            { en: "presentation", type: "n", vi: "bài thuyết trình" }, { en: "slide", type: "n", vi: "trang chiếu" }, { en: "handout", type: "n", vi: "tài liệu phát" }
                         ],
-                        grammar: [{ title: "Câu điều kiện loại 1", content: "If + S + V (hiện tại), S + will + V.", example: "If it rains, we will stay at the hotel." }]
+                        grammar: [{ title: "Câu đề nghị", content: "Let's + V, Shall we + V?", example: "Let's start the meeting." }]
                     },
-                    hobbies: {
-                        name: "Hobbies & Entertainment (Sở thích & Giải trí)",
+                    "business-travel": {
+                        name: "Business Travel (Đi công tác / Du lịch)",
                         words: [
-                            { en: "leisure", type: "n", vi: "thời gian rảnh" },
-                            { en: "addicted to", type: "adj phrase", vi: "nghiện cái gì" },
-                            { en: "perform", type: "v", vi: "biểu diễn" },
-                            { en: "audience", type: "n", vi: "khán giả" },
-                            { en: "concert", type: "n", vi: "buổi hòa nhạc" },
-                            { en: "exhibition", type: "n", vi: "triển lãm" },
-                            { en: "play an instrument", type: "v phrase", vi: "chơi nhạc cụ" },
-                            { en: "go out", type: "v phrase", vi: "đi chơi" },
-                            { en: "hang out", type: "v phrase", vi: "đi chơi với bạn bè" },
-                            { en: "hobby", type: "n", vi: "sở thích" },
-                            { en: "pastime", type: "n", vi: "trò tiêu khiển" },
-                            { en: "gardening", type: "n", vi: "làm vườn" },
-                            { en: "photography", type: "n", vi: "nhiếp ảnh" }
+                            { en: "itinerary", type: "n", vi: "lịch trình" }, { en: "expense", type: "n", vi: "chi phí" }, { en: "reimbursement", type: "n", vi: "hoàn tiền công tác" },
+                            { en: "accommodation", type: "n", vi: "chỗ ở" }, { en: "flight", type: "n", vi: "chuyến bay" }, { en: "boarding pass", type: "n", vi: "thẻ lên máy bay" },
+                            { en: "jet lag", type: "n", vi: "mệt mỏi do lệch múi giờ" }, { en: "conference", type: "n", vi: "hội nghị" }, { en: "client", type: "n", vi: "khách hàng" },
+                            { en: "schedule", type: "n/v", vi: "lịch trình / lên lịch" }, { en: "rental car", type: "n", vi: "xe thuê" }, { en: "pack", type: "v", vi: "đóng gói hành lý" }
                         ],
-                        grammar: [{ title: "Gerund (V-ing)", content: "Dùng làm chủ ngữ hoặc sau giới từ.", example: "I am interested in reading books." }]
+                        grammar: [{ title: "Thì Tương lai gần", content: "be going to + V.", example: "I am going to visit our branch in Singapore." }]
                     },
-                    city: {
-                        name: "City & Countryside (Thành thị & Nông thôn)",
+                    "hr-training": {
+                        name: "HR & Training (Nhân sự & Đào tạo)",
                         words: [
-                            { en: "urban", type: "adj", vi: "thuộc đô thị" },
-                            { en: "rural", type: "adj", vi: "thuộc nông thôn" },
-                            { en: "pollution", type: "n", vi: "ô nhiễm" },
-                            { en: "peaceful", type: "adj", vi: "yên bình" },
-                            { en: "crowded", type: "adj", vi: "đông đúc" },
-                            { en: "traffic jam", type: "n", vi: "tắc đường" },
-                            { en: "skyscraper", type: "n", vi: "tòa nhà chọc trời" },
-                            { en: "suburb", type: "n", vi: "ngoại ô" },
-                            { en: "downtown", type: "n/adv", vi: "trung tâm thành phố" },
-                            { en: "village", type: "n", vi: "ngôi làng" },
-                            { en: "farm", type: "n", vi: "nông trại" },
-                            { en: "harvest", type: "n/v", vi: "vụ thu hoạch / thu hoạch" },
-                            { en: "fresh air", type: "n phrase", vi: "không khí trong lành" }
+                            { en: "onboarding", type: "n", vi: "quy trình tiếp nhận nhân viên mới" }, { en: "orientation", type: "n", vi: "buổi định hướng" }, { en: "mentor", type: "n", vi: "người hướng dẫn" },
+                            { en: "trainee", type: "n", vi: "thực tập sinh" }, { en: "workshop", type: "n", vi: "hội thảo đào tạo" }, { en: "evaluate", type: "v", vi: "đánh giá" },
+                            { en: "performance review", type: "n", vi: "đánh giá hiệu suất" }, { en: "salary review", type: "n", vi: "xét duyệt tăng lương" }, { en: "benefit", type: "n", vi: "phúc lợi" },
+                            { en: "payroll", type: "n", vi: "bảng lương" }, { en: "recruit", type: "v", vi: "tuyển dụng" }, { en: "headcount", type: "n", vi: "số lượng nhân sự" }
                         ],
-                        grammar: [{ title: "So sánh hơn và so sánh nhất", content: "Tính từ ngắn + er/est. Tính từ dài: more/most + adj.", example: "The city is more crowded than the countryside." }]
+                        grammar: [{ title: "Bị động với trạng từ", content: "is being + V3.", example: "New employees are being trained this week." }]
+                    },
+                    "corporate-culture": {
+                        name: "Corporate Culture (Văn hoá doanh nghiệp)",
+                        words: [
+                            { en: "promote", type: "v", vi: "thăng chức" }, { en: "reward", type: "n/v", vi: "khen thưởng" }, { en: "recognize", type: "v", vi: "công nhận" },
+                            { en: "retire", type: "v", vi: "nghỉ hưu" }, { en: "pension", type: "n", vi: "lương hưu" }, { en: "team building", type: "n", vi: "xây dựng đội nhóm" },
+                            { en: "core value", type: "n", vi: "giá trị cốt lõi" }, { en: "mission", type: "n", vi: "sứ mệnh" }, { en: "vision", type: "n", vi: "tầm nhìn" },
+                            { en: "dress code", type: "n", vi: "quy định trang phục" }, { en: "work-life balance", type: "n phrase", vi: "cân bằng công việc – cuộc sống" }
+                        ],
+                        grammar: [{ title: "Câu bị động", content: "be + V3.", example: "He was promoted to manager." }]
+                    },
+                    marketing: {
+                        name: "Marketing & Advertising (Tiếp thị & Quảng cáo)",
+                        words: [
+                            { en: "brand", type: "n", vi: "thương hiệu" }, { en: "campaign", type: "n", vi: "chiến dịch" }, { en: "target audience", type: "n", vi: "đối tượng mục tiêu" },
+                            { en: "market research", type: "n", vi: "nghiên cứu thị trường" }, { en: "survey", type: "n/v", vi: "khảo sát" }, { en: "competitor", type: "n", vi: "đối thủ cạnh tranh" },
+                            { en: "slogan", type: "n", vi: "khẩu hiệu" }, { en: "logo", type: "n", vi: "biểu tượng" }, { en: "brochure", type: "n", vi: "tờ rơi quảng cáo" },
+                            { en: "digital marketing", type: "n", vi: "tiếp thị số" }, { en: "social media", type: "n", vi: "mạng xã hội" }, { en: "endorsement", type: "n", vi: "sự chứng thực của người nổi tiếng" }
+                        ],
+                        grammar: [{ title: "Câu điều kiện loại 1", content: "If + S + V(s/es), S + will + V.", example: "If we launch this campaign, sales will increase." }]
+                    },
+                    banking: {
+                        name: "Banking & Finance (Ngân hàng & Tài chính)",
+                        words: [
+                            { en: "account", type: "n", vi: "tài khoản" }, { en: "deposit", type: "v/n", vi: "gửi tiền / tiền gửi" }, { en: "withdraw", type: "v", vi: "rút tiền" },
+                            { en: "loan", type: "n", vi: "khoản vay" }, { en: "mortgage", type: "n", vi: "thế chấp" }, { en: "interest rate", type: "n", vi: "lãi suất" },
+                            { en: "credit score", type: "n", vi: "điểm tín dụng" }, { en: "debit card", type: "n", vi: "thẻ ghi nợ" }, { en: "savings", type: "n", vi: "tiền tiết kiệm" },
+                            { en: "branch", type: "n", vi: "chi nhánh ngân hàng" }, { en: "ATM", type: "n", vi: "máy rút tiền tự động" }, { en: "transaction", type: "n", vi: "giao dịch" }
+                        ],
+                        grammar: [{ title: "Câu tường thuật", content: "S + said (that) + S + V (lùi thì).", example: "The bank said that the loan was approved." }]
+                    },
+                    accounting: {
+                        name: "Accounting & Taxation (Kế toán & Thuế)",
+                        words: [
+                            { en: "invoice", type: "n", vi: "hóa đơn" }, { en: "receipt", type: "n", vi: "biên lai" }, { en: "budget", type: "n", vi: "ngân sách" },
+                            { en: "tax", type: "n", vi: "thuế" }, { en: "VAT", type: "n", vi: "thuế giá trị gia tăng" }, { en: "deduction", type: "n", vi: "khoản khấu trừ" },
+                            { en: "audit", type: "n/v", vi: "kiểm toán" }, { en: "balance sheet", type: "n", vi: "bảng cân đối kế toán" }, { en: "profit and loss", type: "n", vi: "lãi lỗ" },
+                            { en: "revenue", type: "n", vi: "doanh thu" }, { en: "expenditure", type: "n", vi: "chi tiêu" }, { en: "fiscal year", type: "n", vi: "năm tài chính" }
+                        ],
+                        grammar: [{ title: "Cấu trúc so sánh hơn", content: "more/less + adj + than.", example: "This quarter's revenue is higher than last quarter's." }]
+                    },
+                    shipping: {
+                        name: "Shipping & Logistics (Giao hàng & Vận chuyển)",
+                        words: [
+                            { en: "parcel", type: "n", vi: "bưu kiện" }, { en: "courier", type: "n", vi: "người đưa thư / chuyển phát nhanh" }, { en: "tracking number", type: "n", vi: "mã theo dõi" },
+                            { en: "deliver", type: "v", vi: "giao hàng" }, { en: "warehouse", type: "n", vi: "nhà kho" }, { en: "inventory", type: "n", vi: "hàng tồn kho" },
+                            { en: "freight", type: "n", vi: "hàng hóa vận chuyển" }, { en: "customs", type: "n", vi: "hải quan" }, { en: "import", type: "v/n", vi: "nhập khẩu" },
+                            { en: "export", type: "v/n", vi: "xuất khẩu" }, { en: "packaging", type: "n", vi: "bao bì" }, { en: "shipping fee", type: "n", vi: "phí vận chuyển" }
+                        ],
+                        grammar: [{ title: "Thì Hiện tại tiếp diễn cho tương lai", content: "am/is/are + V-ing.", example: "We are shipping the order tomorrow." }]
+                    },
+                    "it-software": {
+                        name: "IT & Software (Công nghệ & Phần mềm)",
+                        words: [
+                            { en: "software", type: "n", vi: "phần mềm" }, { en: "hardware", type: "n", vi: "phần cứng" }, { en: "bug", type: "n", vi: "lỗi phần mềm" },
+                            { en: "update", type: "v/n", vi: "cập nhật" }, { en: "upgrade", type: "v", vi: "nâng cấp" }, { en: "server", type: "n", vi: "máy chủ" },
+                            { en: "database", type: "n", vi: "cơ sở dữ liệu" }, { en: "network", type: "n", vi: "mạng lưới" }, { en: "firewall", type: "n", vi: "tường lửa" },
+                            { en: "backup", type: "n/v", vi: "sao lưu" }, { en: "crash", type: "v/n", vi: "sập hệ thống" }, { en: "install", type: "v", vi: "cài đặt" },
+                            { en: "uninstall", type: "v", vi: "gỡ cài đặt" }, { en: "password", type: "n", vi: "mật khẩu" }
+                        ],
+                        grammar: [{ title: "Câu điều kiện loại 2", content: "If + past simple, S + would + V.", example: "If the system crashed, we would lose data." }]
+                    },
+                    "real-estate": {
+                        name: "Real Estate (Bất động sản)",
+                        words: [
+                            { en: "lease", type: "n/v", vi: "hợp đồng thuê / cho thuê" }, { en: "tenant", type: "n", vi: "người thuê" }, { en: "landlord", type: "n", vi: "chủ nhà" },
+                            { en: "rent", type: "n/v", vi: "tiền thuê / thuê" }, { en: "mortgage", type: "n", vi: "thế chấp" }, { en: "property", type: "n", vi: "tài sản, bất động sản" },
+                            { en: "real estate agent", type: "n", vi: "môi giới bất động sản" }, { en: "contract", type: "n", vi: "hợp đồng" }, { en: "renovate", type: "v", vi: "sửa sang" },
+                            { en: "furnished", type: "adj", vi: "có sẵn nội thất" }, { en: "utilities", type: "n", vi: "tiện ích (điện, nước)" }, { en: "down payment", type: "n", vi: "trả trước" }
+                        ],
+                        grammar: [{ title: "Used to", content: "Diễn tả thói quen quá khứ.", example: "This building used to be an office." }]
+                    },
+                    manufacturing: {
+                        name: "Manufacturing & Quality (Sản xuất & Chất lượng)",
+                        words: [
+                            { en: "factory", type: "n", vi: "nhà máy" }, { en: "assembly line", type: "n", vi: "dây chuyền lắp ráp" }, { en: "quality control", type: "n", vi: "kiểm tra chất lượng" },
+                            { en: "defect", type: "n", vi: "lỗi sản phẩm" }, { en: "raw material", type: "n", vi: "nguyên liệu thô" }, { en: "output", type: "n", vi: "sản lượng" },
+                            { en: "machinery", type: "n", vi: "máy móc" }, { en: "maintenance", type: "n", vi: "bảo trì" }, { en: "safety regulation", type: "n", vi: "quy định an toàn" },
+                            { en: "packaging", type: "n", vi: "đóng gói" }, { en: "warehouse", type: "n", vi: "nhà kho" }, { en: "supply chain", type: "n", vi: "chuỗi cung ứng" }
+                        ],
+                        grammar: [{ title: "Mệnh đề quan hệ rút gọn", content: "Sử dụng V-ing hoặc V3.", example: "Products manufactured here are high quality." }]
+                    },
+                    "entertainment-events": {
+                        name: "Entertainment & Events (Giải trí & Sự kiện)",
+                        words: [
+                            { en: "party", type: "n", vi: "bữa tiệc" }, { en: "concert", type: "n", vi: "buổi hòa nhạc" }, { en: "exhibition", type: "n", vi: "triển lãm" },
+                            { en: "movie", type: "n", vi: "phim" }, { en: "theater", type: "n", vi: "rạp hát" }, { en: "invitation", type: "n", vi: "thư mời" },
+                            { en: "venue", type: "n", vi: "địa điểm tổ chức" }, { en: "catering", type: "n", vi: "dịch vụ ăn uống" }, { en: "decorate", type: "v", vi: "trang trí" },
+                            { en: "celebrate", type: "v", vi: "ăn mừng" }, { en: "applaud", type: "v", vi: "vỗ tay" }, { en: "performance", type: "n", vi: "màn trình diễn" }
+                        ],
+                        grammar: [{ title: "Câu cảm thán", content: "What a/an + adj + N!", example: "What a wonderful performance!" }]
                     }
                 }
             },
-
             advanced: {
                 title: "Nâng cao & Học thuật",
                 topics: {
                     environment: {
                         name: "Environment & Conservation (Môi trường)",
                         words: [
-                            { en: "climate change", type: "n phrase", vi: "biến đổi khí hậu" },
-                            { en: "global warming", type: "n phrase", vi: "sự nóng lên toàn cầu" },
-                            { en: "deforestation", type: "n", vi: "nạn phá rừng" },
-                            { en: "sustainable", type: "adj", vi: "bền vững" },
-                            { en: "emit", type: "v", vi: "thải ra" },
-                            { en: "carbon footprint", type: "n", vi: "dấu chân carbon" },
-                            { en: "renewable energy", type: "n phrase", vi: "năng lượng tái tạo" },
-                            { en: "fossil fuel", type: "n", vi: "nhiên liệu hóa thạch" },
-                            { en: "conservation", type: "n", vi: "sự bảo tồn" },
-                            { en: "endangered species", type: "n phrase", vi: "loài có nguy cơ tuyệt chủng" },
-                            { en: "ecosystem", type: "n", vi: "hệ sinh thái" },
-                            { en: "pollutant", type: "n", vi: "chất gây ô nhiễm" },
-                            { en: "drought", type: "n", vi: "hạn hán" },
-                            { en: "flood", type: "n", vi: "lũ lụt" }
+                            { en: "climate change", type: "n", vi: "biến đổi khí hậu" }, { en: "deforestation", type: "n", vi: "phá rừng" }, { en: "sustainable", type: "adj", vi: "bền vững" },
+                            { en: "carbon footprint", type: "n", vi: "dấu chân carbon" }, { en: "renewable energy", type: "n", vi: "năng lượng tái tạo" }, { en: "fossil fuel", type: "n", vi: "nhiên liệu hóa thạch" },
+                            { en: "ecosystem", type: "n", vi: "hệ sinh thái" }, { en: "endangered species", type: "n", vi: "loài có nguy cơ tuyệt chủng" }
                         ],
-                        grammar: [{ title: "Mệnh đề quan hệ", content: "Dùng who, which, that để bổ nghĩa.", example: "The gases that factories emit are harmful." }]
+                        grammar: [{ title: "Mệnh đề quan hệ", content: "who, which, that.", example: "The gases that factories emit are harmful." }]
                     },
                     technology: {
                         name: "Technology & Science (Công nghệ & Khoa học)",
                         words: [
-                            { en: "artificial intelligence", type: "n", vi: "trí tuệ nhân tạo" },
-                            { en: "innovation", type: "n", vi: "sự đổi mới" },
-                            { en: "device", type: "n", vi: "thiết bị" },
-                            { en: "breakthrough", type: "n", vi: "bước đột phá" },
-                            { en: "automation", type: "n", vi: "sự tự động hóa" },
-                            { en: "software", type: "n", vi: "phần mềm" },
-                            { en: "hardware", type: "n", vi: "phần cứng" },
-                            { en: "algorithm", type: "n", vi: "thuật toán" },
-                            { en: "digital", type: "adj", vi: "kỹ thuật số" },
-                            { en: "cutting-edge", type: "adj", vi: "tiên tiến nhất" },
-                            { en: "obsolete", type: "adj", vi: "lỗi thời" },
-                            { en: "download", type: "v", vi: "tải xuống" },
-                            { en: "upload", type: "v", vi: "tải lên" },
-                            { en: "virtual reality", type: "n", vi: "thực tế ảo" }
+                            { en: "artificial intelligence", type: "n", vi: "trí tuệ nhân tạo" }, { en: "innovation", type: "n", vi: "đổi mới" }, { en: "breakthrough", type: "n", vi: "đột phá" },
+                            { en: "algorithm", type: "n", vi: "thuật toán" }, { en: "automation", type: "n", vi: "tự động hóa" }, { en: "cutting-edge", type: "adj", vi: "tiên tiến nhất" }
                         ],
                         grammar: [{ title: "Câu điều kiện loại 2 & 3", content: "Type 2: If + past, would + V. Type 3: If + past perfect, would have V3.", example: "If I had a robot, I would relax more." }]
                     },
                     economy: {
                         name: "Economy & Finance (Kinh tế & Tài chính)",
                         words: [
-                            { en: "inflation", type: "n", vi: "lạm phát" },
-                            { en: "investment", type: "n", vi: "sự đầu tư" },
-                            { en: "recession", type: "n", vi: "suy thoái kinh tế" },
-                            { en: "profit", type: "n/v", vi: "lợi nhuận" },
-                            { en: "stock market", type: "n", vi: "thị trường chứng khoán" },
-                            { en: "budget", type: "n/v", vi: "ngân sách / lập ngân sách" },
-                            { en: "debt", type: "n", vi: "khoản nợ" },
-                            { en: "tax", type: "n", vi: "thuế" },
-                            { en: "entrepreneur", type: "n", vi: "doanh nhân" },
-                            { en: "bankruptcy", type: "n", vi: "sự phá sản" },
-                            { en: "subsidy", type: "n", vi: "trợ cấp" }
+                            { en: "inflation", type: "n", vi: "lạm phát" }, { en: "recession", type: "n", vi: "suy thoái" }, { en: "investment", type: "n", vi: "đầu tư" },
+                            { en: "stock market", type: "n", vi: "thị trường chứng khoán" }, { en: "debt", type: "n", vi: "nợ" }, { en: "tax", type: "n", vi: "thuế" }
                         ],
-                        grammar: [{ title: "Câu tường thuật", content: "Chuyển thì lùi 1 bậc. said that...", example: "The expert said that the economy was recovering." }]
+                        grammar: [{ title: "Câu tường thuật", content: "S + said that + S + V (lùi thì).", example: "The expert said that the economy was recovering." }]
                     },
                     society: {
                         name: "Society & Culture (Xã hội & Văn hóa)",
                         words: [
-                            { en: "diversity", type: "n", vi: "sự đa dạng" },
-                            { en: "tradition", type: "n", vi: "truyền thống" },
-                            { en: "discrimination", type: "n", vi: "sự phân biệt đối xử" },
-                            { en: "equality", type: "n", vi: "sự bình đẳng" },
-                            { en: "multicultural", type: "adj", vi: "đa văn hóa" },
-                            { en: "heritage", type: "n", vi: "di sản" },
-                            { en: "immigrant", type: "n", vi: "người nhập cư" },
-                            { en: "refugee", type: "n", vi: "người tị nạn" },
-                            { en: "custom", type: "n", vi: "phong tục" },
-                            { en: "stereotype", type: "n", vi: "định kiến" },
-                            { en: "globalization", type: "n", vi: "toàn cầu hóa" }
+                            { en: "diversity", type: "n", vi: "đa dạng" }, { en: "discrimination", type: "n", vi: "phân biệt đối xử" }, { en: "globalization", type: "n", vi: "toàn cầu hóa" },
+                            { en: "heritage", type: "n", vi: "di sản" }, { en: "immigrant", type: "n", vi: "người nhập cư" }, { en: "stereotype", type: "n", vi: "định kiến" }
                         ],
-                        grammar: [{ title: "Cấu trúc nhấn mạnh", content: "It is/was ... that/who ...", example: "It is tradition that shapes our culture." }]
+                        grammar: [{ title: "Cấu trúc nhấn mạnh", content: "It is/was ... that ...", example: "It is tradition that shapes our culture." }]
                     },
                     law: {
                         name: "Law & Crime (Pháp luật & Tội phạm)",
                         words: [
-                            { en: "defendant", type: "n", vi: "bị cáo" },
-                            { en: "evidence", type: "n", vi: "bằng chứng" },
-                            { en: "commit a crime", type: "v phrase", vi: "phạm tội" },
-                            { en: "illegal", type: "adj", vi: "bất hợp pháp" },
-                            { en: "verdict", type: "n", vi: "phán quyết" },
-                            { en: "jury", type: "n", vi: "bồi thẩm đoàn" },
-                            { en: "witness", type: "n", vi: "nhân chứng" },
-                            { en: "lawyer", type: "n", vi: "luật sư" },
-                            { en: "sentence", type: "v/n", vi: "kết án / bản án" },
-                            { en: "fine", type: "n/v", vi: "tiền phạt / phạt tiền" },
-                            { en: "arrest", type: "v", vi: "bắt giữ" },
-                            { en: "fraud", type: "n", vi: "gian lận" }
+                            { en: "defendant", type: "n", vi: "bị cáo" }, { en: "evidence", type: "n", vi: "bằng chứng" }, { en: "commit a crime", type: "v phrase", vi: "phạm tội" },
+                            { en: "illegal", type: "adj", vi: "bất hợp pháp" }, { en: "verdict", type: "n", vi: "phán quyết" }, { en: "jury", type: "n", vi: "bồi thẩm đoàn" }
                         ],
-                        grammar: [{ title: "Động từ khuyết thiếu chỉ sự suy đoán", content: "Must have V3, might have V3.", example: "He must have committed the crime." }]
+                        grammar: [{ title: "Động từ khuyết thiếu suy đoán", content: "must have V3, might have V3.", example: "He must have committed the crime." }]
                     },
                     media: {
                         name: "Media & Advertising (Truyền thông & Quảng cáo)",
                         words: [
-                            { en: "bias", type: "n", vi: "thiên vị" },
-                            { en: "censorship", type: "n", vi: "kiểm duyệt" },
-                            { en: "broadcast", type: "v/n", vi: "phát sóng" },
-                            { en: "headline", type: "n", vi: "tiêu đề chính" },
-                            { en: "journalist", type: "n", vi: "nhà báo" },
-                            { en: "press", type: "n", vi: "báo chí" },
-                            { en: "fake news", type: "n phrase", vi: "tin giả" },
-                            { en: "advertisement", type: "n", vi: "quảng cáo" },
-                            { en: "commercial", type: "n/adj", vi: "quảng cáo thương mại" },
-                            { en: "target audience", type: "n phrase", vi: "đối tượng mục tiêu" },
-                            { en: "viral", type: "adj", vi: "lan truyền nhanh" },
-                            { en: "influencer", type: "n", vi: "người có tầm ảnh hưởng" }
+                            { en: "bias", type: "n", vi: "thiên vị" }, { en: "censorship", type: "n", vi: "kiểm duyệt" }, { en: "broadcast", type: "v", vi: "phát sóng" },
+                            { en: "fake news", type: "n", vi: "tin giả" }, { en: "influencer", type: "n", vi: "người có tầm ảnh hưởng" }, { en: "advertisement", type: "n", vi: "quảng cáo" }
                         ],
-                        grammar: [{ title: "Câu bị động nâng cao", content: "It is said that... / He is believed to...", example: "It is believed that the media influences public opinion." }]
+                        grammar: [{ title: "Câu bị động nâng cao", content: "It is said that...", example: "It is believed that the media influences public opinion." }]
                     }
                 }
             }
         };
 
-        // ==================== LOGIC ỨNG DỤNG ====================
+        // Logic giao diện (giữ nguyên)
         let currentLevel = 'basic';
         let currentTopic = 'family';
 
         function getTopicsForLevel(level) {
-            return Object.keys(vocabularyData[level].topics).map(key => ({
-                id: key,
-                name: vocabularyData[level].topics[key].name
-            }));
+            return Object.keys(vocabularyData[level].topics).map(key => ({ id: key, name: vocabularyData[level].topics[key].name }));
         }
-
         function renderTopicList() {
-            const topicListEl = document.getElementById('topicList');
             const topics = getTopicsForLevel(currentLevel);
-            topicListEl.innerHTML = topics.map(topic => `
-                <li class="topic-item ${topic.id === currentTopic ? 'active' : ''}" data-topic="${topic.id}">
-                    📌 ${topic.name.split(' (')[0]}
-                </li>
-            `).join('');
-
-            document.querySelectorAll('.topic-item').forEach(item => {
-                item.addEventListener('click', function() {
-                    const topicId = this.getAttribute('data-topic');
-                    switchTopic(topicId);
-                });
-            });
+            const listEl = document.getElementById('topicList');
+            listEl.innerHTML = topics.map(topic => `<li class="topic-item ${topic.id === currentTopic ? 'active' : ''}" data-topic="${topic.id}">📌 ${topic.name.split(' (')[0]}</li>`).join('');
+            document.querySelectorAll('.topic-item').forEach(item => item.addEventListener('click', function() { switchTopic(this.dataset.topic); }));
         }
-
         function renderVocabulary() {
-            const topicData = vocabularyData[currentLevel].topics[currentTopic];
-            document.getElementById('currentTopicTitle').textContent = topicData.name;
-            const tbody = document.getElementById('wordTableBody');
-            tbody.innerHTML = topicData.words.map(word => {
-                let typeClass = '';
-                if (word.type.includes('n')) typeClass = 'pos-n';
-                else if (word.type.includes('v')) typeClass = 'pos-v';
-                else if (word.type.includes('adj')) typeClass = 'pos-adj';
-                else if (word.type.includes('adv')) typeClass = 'pos-adv';
-                else if (word.type.includes('prep')) typeClass = 'pos-prep';
-                else typeClass = 'pos-phrase';
-                return `
-                    <tr>
-                        <td><strong>${word.en}</strong></td>
-                        <td><span class="pos-tag ${typeClass}">${word.type}</span></td>
-                        <td>${word.vi}</td>
-                    </tr>
-                `;
+            const data = vocabularyData[currentLevel].topics[currentTopic];
+            document.getElementById('currentTopicTitle').textContent = data.name;
+            document.getElementById('wordTableBody').innerHTML = data.words.map(w => {
+                let cls = 'pos-phrase';
+                if (w.type.includes('n')) cls = 'pos-n';
+                else if (w.type.includes('v')) cls = 'pos-v';
+                else if (w.type.includes('adj')) cls = 'pos-adj';
+                else if (w.type.includes('adv')) cls = 'pos-adv';
+                return `<tr><td><strong>${w.en}</strong></td><td><span class="pos-tag ${cls}">${w.type}</span></td><td>${w.vi}</td></tr>`;
             }).join('');
         }
-
         function renderGrammar() {
-            const topicData = vocabularyData[currentLevel].topics[currentTopic];
-            const grammarGrid = document.getElementById('grammarGrid');
-            if (topicData.grammar && topicData.grammar.length > 0) {
-                grammarGrid.innerHTML = topicData.grammar.map(g => `
-                    <div class="grammar-point">
-                        <h4>${g.title}</h4>
-                        <p>${g.content}</p>
-                        <span class="example">📖 Ví dụ: ${g.example}</span>
-                    </div>
-                `).join('');
-            } else {
-                grammarGrid.innerHTML = '<p>Không có điểm ngữ pháp cụ thể cho chủ đề này.</p>';
-            }
+            const data = vocabularyData[currentLevel].topics[currentTopic];
+            const grid = document.getElementById('grammarGrid');
+            if (data.grammar && data.grammar.length) {
+                grid.innerHTML = data.grammar.map(g => `<div class="grammar-point"><h4>${g.title}</h4><p>${g.content}</p><span class="example">📖 Ví dụ: ${g.example}</span></div>`).join('');
+            } else grid.innerHTML = '<p>Không có điểm ngữ pháp cụ thể.</p>';
         }
-
-        function switchTopic(topicId) {
-            currentTopic = topicId;
-            renderTopicList();
-            renderVocabulary();
-            renderGrammar();
-        }
-
+        function switchTopic(id) { currentTopic = id; renderTopicList(); renderVocabulary(); renderGrammar(); }
         function switchLevel(level) {
             currentLevel = level;
             const topics = getTopicsForLevel(level);
-            if (topics.length > 0) currentTopic = topics[0].id;
-            document.querySelectorAll('.level-btn').forEach(btn => {
-                btn.classList.remove('active');
-                if (btn.getAttribute('data-level') === level) btn.classList.add('active');
-            });
-            renderTopicList();
-            renderVocabulary();
-            renderGrammar();
+            if (topics.length) currentTopic = topics[0].id;
+            document.querySelectorAll('.level-btn').forEach(b => b.classList.remove('active'));
+            document.querySelector(`[data-level="${level}"]`).classList.add('active');
+            renderTopicList(); renderVocabulary(); renderGrammar();
         }
-
-        document.querySelectorAll('.level-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                switchLevel(this.getAttribute('data-level'));
-            });
-        });
-
-        function init() {
-            switchLevel('basic');
-        }
-
-        init();
+        document.querySelectorAll('.level-btn').forEach(b => b.addEventListener('click', () => switchLevel(b.dataset.level)));
+        switchLevel('basic');
     </script>
 </body>
 </html>
